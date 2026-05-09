@@ -1,0 +1,10 @@
+{
+  "name": "@cortexos/events",
+  "version": "0.1.0",
+  "description": "CortexOS Events Library - Event definitions and handlers",
+  "main": "dist/index.js",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

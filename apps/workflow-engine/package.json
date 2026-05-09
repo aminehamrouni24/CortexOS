@@ -1,0 +1,23 @@
+{
+  "name": "@cortexos/workflow-engine",
+  "version": "0.1.0",
+  "description": "CortexOS Workflow Engine - Automation and orchestration",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "nest build",
+    "start": "node dist/main",
+    "dev": "nest start --watch",
+    "lint": "eslint \"{src}/**/*.ts\""
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.2.10",
+    "@nestjs/core": "^10.2.10",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.1",
+    "bullmq": "^4.11.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}

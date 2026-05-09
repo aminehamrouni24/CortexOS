@@ -1,0 +1,16 @@
+{
+  "name": "@cortexos/database",
+  "version": "0.1.0",
+  "description": "CortexOS Database Library - Schemas and migrations",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "typeorm": "^0.3.17",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
